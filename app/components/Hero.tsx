@@ -4,6 +4,12 @@ import { useState } from 'react'
 import { CheckCircle2, Phone } from 'lucide-react'
 import { formatPhone, isValidPhone } from '../lib/format'
 
+declare global {
+  interface Window {
+    ym?: (id: number, action: string, goal: string) => void
+  }
+}
+
 export default function Hero() {
   const [name, setName] = useState('')
   const [phone, setPhone] = useState('+7')
@@ -28,6 +34,8 @@ export default function Hero() {
       })
       const data = await res.json()
       if (!res.ok) throw new Error(data.error || 'Ошибка отправки')
+
+      window.ym?.(115165787, 'reachGoal', 'lead_submit')
 
       setStatus('success')
       setName('')
