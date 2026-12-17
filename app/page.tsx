@@ -1,6 +1,7 @@
 import Header from './components/Header'
 import Hero from './components/Hero'
 import Advantages from './components/Advantages'
+import Clients from './components/Clients'
 import Catalog from './components/Catalog'
 import Production from './components/Production'
 import Process from './components/Process'
@@ -19,6 +20,7 @@ export default function Home() {
       <Header />
       <Hero />
       <Advantages />
+      <Clients />
       <Catalog />
       <Production />
       <Process />

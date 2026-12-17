@@ -52,7 +52,7 @@ export default function Hero() {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32 grid lg:grid-cols-2 gap-12 items-center">
         <div>
           <div className="inline-flex items-center gap-2 bg-amber-600/20 border border-amber-600/40 text-amber-400 text-sm font-medium px-3 py-1 rounded-full mb-6">
-            Собственное производство • Гарантия 5 лет
+            Альметьевск и юго-восток Татарстана • Гарантия 5 лет
           </div>
 
           <h1 className="text-4xl lg:text-6xl font-bold leading-tight mb-6">
@@ -60,8 +60,8 @@ export default function Hero() {
           </h1>
 
           <p className="text-lg text-neutral-300 mb-8 max-w-xl">
-            Бесплатный замер, 3D-проект и изготовление от 14 дней. Фиксированная смета
-            без скрытых платежей.
+            Бесплатный замер, 3D-проект и изготовление от 14 дней. Работаем в Альметьевске,
+            Лениногорске, Бугульме, Русском Акташе и по округу.
           </p>
 
           <div className="flex flex-wrap gap-4 mb-10">

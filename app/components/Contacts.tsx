@@ -8,7 +8,10 @@ export default function Contacts() {
           <h2 className="text-3xl lg:text-4xl font-bold text-neutral-900 mb-4">
             Контакты
           </h2>
-          <p className="text-neutral-600">Приезжайте в офис или свяжитесь удобным способом</p>
+          <p className="text-neutral-600">
+            Работаем в Альметьевске и по юго-востоку Татарстана — приезжайте в офис
+            или свяжитесь удобным способом
+          </p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-8">
