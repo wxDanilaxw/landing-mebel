@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Manrope } from 'next/font/google'
+import { YandexMetricaProvider, standardYMInitParameters } from '@artginzburg/next-ym'
 import './globals.css'
 
 const manrope = Manrope({
@@ -28,7 +29,20 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ru">
-      <body className={`${manrope.variable} font-sans antialiased`}>{children}</body>
+      <body className={`${manrope.variable} font-sans antialiased`}>
+        <YandexMetricaProvider
+          initParameters={{
+            ...standardYMInitParameters,
+            clickmap: true,
+            trackLinks: true,
+            accurateTrackBounce: true,
+            webvisor: true,
+          }}
+          id={115165787}
+        >
+          {children}
+        </YandexMetricaProvider>
+      </body>
     </html>
   )
 }
