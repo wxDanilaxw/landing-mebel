@@ -54,29 +54,38 @@ export default function Faq() {
         </div>
 
         <div className="space-y-3">
-          {faqs.map((faq, i) => (
-            <div
-              key={i}
-              className="bg-white rounded-xl border border-neutral-200 overflow-hidden"
-            >
-              <button
-                onClick={() => setOpen(open === i ? null : i)}
-                className="w-full flex items-center justify-between p-5 text-left hover:bg-neutral-50 transition"
+          {faqs.map((faq, i) => {
+            const isOpen = open === i
+            return (
+              <div
+                key={i}
+                className="bg-white rounded-xl border border-neutral-200 overflow-hidden"
               >
-                <span className="font-semibold text-neutral-900 pr-4">{faq.q}</span>
-                <ChevronDown
-                  className={`w-5 h-5 text-neutral-500 shrink-0 transition-transform ${
-                    open === i ? 'rotate-180' : ''
+                <button
+                  onClick={() => setOpen(isOpen ? null : i)}
+                  className="w-full flex items-center justify-between p-5 text-left hover:bg-neutral-50 transition"
+                >
+                  <span className="font-semibold text-neutral-900 pr-4">{faq.q}</span>
+                  <ChevronDown
+                    className={`w-5 h-5 text-neutral-500 shrink-0 transition-transform duration-300 ${
+                      isOpen ? 'rotate-180' : ''
+                    }`}
+                  />
+                </button>
+                <div
+                  className={`grid transition-all duration-300 ease-in-out ${
+                    isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
                   }`}
-                />
-              </button>
-              {open === i && (
-                <div className="px-5 pb-5 text-neutral-600 leading-relaxed">
-                  {faq.a}
+                >
+                  <div className="overflow-hidden">
+                    <div className="px-5 pb-5 text-neutral-600 leading-relaxed">
+                      {faq.a}
+                    </div>
+                  </div>
                 </div>
-              )}
-            </div>
-          ))}
+              </div>
+            )
+          })}
         </div>
       </div>
     </section>

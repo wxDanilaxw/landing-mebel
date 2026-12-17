@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { CheckCircle2 } from 'lucide-react'
+import { formatPhone, isValidPhone } from '../lib/format'
 
 const categories = [
   'Кухня',
@@ -17,7 +18,7 @@ const categories = [
 
 export default function CtaForm() {
   const [name, setName] = useState('')
-  const [phone, setPhone] = useState('')
+  const [phone, setPhone] = useState('+7')
   const [category, setCategory] = useState('')
   const [comment, setComment] = useState('')
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
@@ -25,6 +26,11 @@ export default function CtaForm() {
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault()
+    if (!isValidPhone(phone)) {
+      setStatus('error')
+      setErrorMsg('Введите номер полностью')
+      return
+    }
     setStatus('loading')
     setErrorMsg('')
 
@@ -45,7 +51,7 @@ export default function CtaForm() {
 
       setStatus('success')
       setName('')
-      setPhone('')
+      setPhone('+7')
       setCategory('')
       setComment('')
     } catch (err) {
@@ -98,7 +104,10 @@ export default function CtaForm() {
                     type="tel"
                     required
                     value={phone}
-                    onChange={(e) => setPhone(e.target.value)}
+                    onFocus={() => {
+                      if (phone === '+7') setPhone('+7')
+                    }}
+                    onChange={(e) => setPhone(formatPhone(e.target.value))}
                     placeholder="+7 (___) ___-__-__"
                     className="w-full px-4 py-3 border border-neutral-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
                   />
@@ -149,8 +158,11 @@ export default function CtaForm() {
               </button>
 
               <p className="text-xs text-neutral-500 text-center">
-                Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.
-                Перезвоним в течение 15 минут.
+                Нажимая кнопку, вы соглашаетесь с{' '}
+                <a href="/privacy" className="underline hover:text-amber-600">
+                  политикой конфиденциальности
+                </a>
+                . Перезвоним в течение 15 минут.
               </p>
             </form>
           )}

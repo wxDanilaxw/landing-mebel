@@ -19,7 +19,7 @@ export default function Contacts() {
               </div>
               <div>
                 <p className="font-semibold text-neutral-900 mb-1">Адрес офиса и производства</p>
-                <p className="text-neutral-600">г. Москва, ул. Примерная, д. 1, стр. 2</p>
+                <p className="text-neutral-600">г. Альметьевск, ул. Ленина, д. 100</p>
               </div>
             </div>
 
@@ -29,8 +29,8 @@ export default function Contacts() {
               </div>
               <div>
                 <p className="font-semibold text-neutral-900 mb-1">Телефон</p>
-                <a href="tel:+79990000000" className="text-neutral-600 hover:text-amber-600 transition">
-                  +7 (999) 000-00-00
+                <a href="tel:+79003225677" className="text-neutral-600 hover:text-amber-600 transition">
+                  +7 900 322-56-77
                 </a>
               </div>
             </div>
@@ -41,8 +41,8 @@ export default function Contacts() {
               </div>
               <div>
                 <p className="font-semibold text-neutral-900 mb-1">Email</p>
-                <a href="mailto:info@example.ru" className="text-neutral-600 hover:text-amber-600 transition">
-                  info@example.ru
+                <a href="mailto:art-klenti@mail.ru" className="text-neutral-600 hover:text-amber-600 transition">
+                  art-klenti@mail.ru
                 </a>
               </div>
             </div>
@@ -59,23 +59,23 @@ export default function Contacts() {
 
             <div className="pt-4">
               <a
-                href="https://wa.me/79990000000"
+                href="https://vk.ru/club239001534"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-semibold px-5 py-3 rounded-lg transition"
+                className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-5 py-3 rounded-lg transition"
               >
                 <MessageCircle className="w-5 h-5" />
-                Написать в WhatsApp
+                Написать в ВК
               </a>
             </div>
           </div>
 
-          {/* Карта */}
           <div className="rounded-2xl overflow-hidden border border-neutral-200 h-96 lg:h-auto">
             <iframe
-              src="https://www.openstreetmap.org/export/embed.html?bbox=37.6173%2C55.7558%2C37.6273%2C55.7658&layer=mapnik"
+              src="https://yandex.ru/map-widget/v1/?ll=52.2978%2C54.9014&z=15&text=Альметьевск%2C%20улица%20Ленина%2C%20100"
               className="w-full h-full"
               loading="lazy"
+              allowFullScreen
             />
           </div>
         </div>

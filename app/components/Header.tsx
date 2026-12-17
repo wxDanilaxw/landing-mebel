@@ -7,7 +7,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-neutral-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         <a href="#" className="text-xl font-bold text-neutral-900">
-          Мебель<span className="text-amber-600">Про</span>
+          АРТ<span className="text-amber-600">-КЛЕНТИ</span>
         </a>
 
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-neutral-700">
@@ -21,11 +21,11 @@ export default function Header() {
 
         <div className="flex items-center gap-4">
           <a
-            href="tel:+79990000000"
+            href="tel:+79003225677"
             className="hidden lg:flex items-center gap-2 text-neutral-900 font-semibold hover:text-amber-600 transition"
           >
             <Phone className="w-4 h-4" />
-            +7 (999) 000-00-00
+            +7 900 322-56-77
           </a>
           <a
             href="#lead-form"
